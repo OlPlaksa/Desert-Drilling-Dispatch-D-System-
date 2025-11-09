@@ -1,0 +1,37 @@
+{
+    "TRIP_SPEED_KMH": 50.0,
+    "drilling_teams": [
+        {
+            "name": "Team Alpha",
+            "location": [0, 0],
+            "workers_count": 8,
+            "equipment_type": "Heavy Rig"
+        },
+        {
+            "name": "Team Beta",
+            "location": [10, 10],
+            "workers_count": 3,
+            "equipment_type": "Light Probe"
+        }
+    ],
+    "well_locations": [
+        {
+            "well_id": 301,
+            "coordinates": [30, 40],
+            "min_workers_required": 7,
+            "required_equipment": "Heavy Rig"
+        },
+        {
+            "well_id": 302,
+            "coordinates": [5, 15],
+            "min_workers_required": 5,
+            "required_equipment": "Light Probe"
+        },
+        {
+            "well_id": 303,
+            "coordinates": [1, 1],
+            "min_workers_required": 2,
+            "required_equipment": "Heavy Rig"
+        }
+    ]
+}
